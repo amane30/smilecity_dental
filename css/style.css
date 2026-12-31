@@ -1,0 +1,214 @@
+/* 🔷 Global Reset */
+* {
+    margin: 0;
+	caret-color: transparent !important;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+/* 🔷 Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 🔷 Carousel */
+.carousel-inner img {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+    filter: brightness(85%);
+}
+
+/* 🔷 Section Styling */
+section {
+    padding: 60px 0;
+}
+
+/* 🔷 Content Section (Premium Gradient) 
+.content-index {
+    background: linear-gradient(135deg, #e3f2fd, #ffffff);
+}*/
+
+/* 🔷 Typography */
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h1.light {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.lead {
+    font-size: 18px;
+    color: #555;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* 🔷 Modern Layout (Flexbox instead of float) */
+.row-custom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.column {
+    flex: 1 1 48%;
+    padding: 10px;
+}
+
+/* 🔷 Image Styling */
+.aboutimg {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* 🔷 Background Image Section */
+.bgimg {
+    background: url('images/blue.png') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 🔷 Navbar Enhancements */
+nav {
+    background-color: #2c3e50;
+    transition: all 0.3s ease;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* 🔷 Dropdown (Modern) */
+.drop-down {
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #34495e;
+    min-width: 200px;
+    border-radius: 8px;
+    display: none;
+    overflow: hidden;
+}
+
+.nav-item:hover .drop-down {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.drop-down li a {
+    display: block;
+    padding: 12px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.drop-down li a:hover {
+    background-color: #2c3e50;
+}
+
+/* 🔷 Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 🔷 Hover Effects */
+.card, .column {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover, .column:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* 🔷 Buttons */
+.btn {
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* 🔷 Footer */
+footer {
+    font-size: 14px;
+}
+
+/* 🔷 Responsive Design */
+@media (max-width: 768px) {
+    
+    .carousel-inner img {
+        height: 60vh;
+    }
+
+    .column {
+        flex: 1 1 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .lead {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+}
+
+/* google maps
+.map-container {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    overflow: hidden;*/
+
+/* 🔷 Whatsapp Float feature */	
+.whatsapp-float {
+position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    padding: 12px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 50%;
+    z-index: 1000;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+.whatsapp-float:hover {
+    background: #20b858;
+}
+	
+
