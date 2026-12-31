@@ -120,7 +120,7 @@
 </div>	
 
 <!-- AI Chatbot-->
-<div id="chatbox" style="position:fixed; bottom:20px; right:20px; width:200px; background:#fff; border:1px solid #ccc; border-radius:10px;">
+<div id="chatbox" style="position:fixed; display:none; bottom:20px; right:20px; width:200px; background:#fff; border:1px solid #ccc; border-radius:10px;">
     <div style="background:#007bff; color:#fff; padding:10px; border-radius:10px 10px 0 0;">
         Dental Assistant
 	<span onclick="minimizeChat()" style="cursor:pointer; margin-right:10px;">➖</span>
