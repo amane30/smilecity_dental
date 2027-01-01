@@ -4,8 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
-    <title>Smile City Dental Clinic</title>
-
+    <title>Smile City Dental Multispeciality Clinic</title>
+    <meta name="description" content="Smile City Multispeciality Dental Clinic. Your smile, our passion. Explore quality dental care and services.">
+    <meta name="robots" content="index, follow">
     <!-- CSS -->
     <link rel="stylesheet" type="text/css" href="css/style.css">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
