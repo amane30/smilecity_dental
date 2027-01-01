@@ -1,0 +1,40 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://smilecity-dental.onrender.com/</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/index.php</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/services.php</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/about.php</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/about2.php</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/support_staff.php</loc>
+        <priority>1.0</priority>
+    </url>
+	
+	<url>
+        <loc>https://smilecity-dental.onrender.com/contact.php</loc>
+        <priority>1.0</priority>
+    </url>
+     
+</urlset>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smilecity-dental.onrender.com/sitemap.xml
